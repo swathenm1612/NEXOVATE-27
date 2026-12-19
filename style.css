@@ -1199,3 +1199,162 @@ a:hover,.section-label span,.contact-call,.contact-index,
   .partner-strip .logo-kec{width:104px!important;height:54px!important}
   .partner-logos{gap:6px!important}
 }
+
+
+/* KEC FEATURE PANEL — larger and edge-to-edge */
+.partner-strip{
+  grid-template-columns:1fr minmax(340px, 520px) 1fr!important;
+  min-height:126px!important;
+  gap:26px!important;
+}
+.partner-strip .logo-kec{
+  width:min(100%,520px)!important;
+  height:112px!important;
+  padding:0!important;
+  overflow:hidden!important;
+  justify-self:center!important;
+  border-width:2px!important;
+}
+.partner-strip .logo-kec img{
+  width:100%!important;
+  height:100%!important;
+  object-fit:fill!important;
+  object-position:center!important;
+}
+.partner-strip .logo-csda,
+.partner-strip .logo-cdcc{width:145px!important;height:78px!important}
+@media(max-width:760px){
+  .partner-strip{
+    grid-template-columns:1fr!important;
+    justify-items:center!important;
+    gap:10px!important;
+    padding:12px 14px!important;
+  }
+  .partner-logos{justify-content:center!important;flex-wrap:wrap!important}
+  .partner-strip .logo-kec{
+    grid-column:auto!important;grid-row:auto!important;
+    width:min(92vw,420px)!important;height:90px!important;
+  }
+  .partner-strip .logo-csda,.partner-strip .logo-cdcc{
+    width:clamp(105px,29vw,145px)!important;height:62px!important;
+  }
+  .partner-spacer{display:none!important}
+}
+@media(max-width:390px){
+  .partner-strip .logo-kec{height:78px!important}
+}
+
+
+/* KEC logo: fill the rectangle without distorting its proportions */
+.partner-strip .logo-kec{
+  height:112px!important;
+  padding:0!important;
+  overflow:hidden!important;
+}
+.partner-strip .logo-kec img{
+  width:100%!important;
+  height:100%!important;
+  object-fit:cover!important;
+  object-position:center!important;
+  display:block!important;
+}
+@media(max-width:760px){
+  .partner-strip .logo-kec{height:90px!important}
+}
+@media(max-width:390px){
+  .partner-strip .logo-kec{height:78px!important}
+}
+
+
+/* NEXOVATE'27 — Palette 1: Deep Petrol Blue */
+:root{
+  --cream-paper:#172B3A;
+  --risotto-tea:#F5F0E6;
+  --fluorescent-pink:#FF6B35;
+  --plum:#F5F0E6;
+  --yellow:#172B3A;
+  --blue:#FF6B35;
+  --plum-soft:#B7C6D4;
+  --canvas:#172B3A;
+  --orange:#FF6B35;
+  --electric-lime:#C6F500;
+  --warm-ivory:#F5F0E6;
+  --orbit-gold:#F4E3A1;
+}
+html,body{background:#172B3A!important;color:#F5F0E6}
+.site-header,.partner-strip,.navbar,.section,.faq,.events-section,
+.transport-section,.contact-section,.site-footer,footer{
+  background-color:#172B3A!important;
+}
+body{color:#F5F0E6!important}
+h1,h2,h3,h4,p,li,label,.section-label,.nav-links a,
+.faq-item summary,.faq-answer p,.contact-person,
+.transport-copy,.event-card p{
+  color:#F5F0E6;
+}
+.nav-brand,.footer-brand,.logo-mark,.logo-name{color:#F5F0E6}
+.nav-brand span,.footer-brand span,.section-label span,
+.faq-number,.faq-heading h2 em,.faq-footnote a{
+  color:#FF6B35!important;
+}
+a:hover{color:#C6F500}
+.logo-card{background:#F5F0E6!important}
+.logo-kec{background:#F5F0E6!important}
+button,.button,.btn,.register-button,.hero-cta{
+  background:#C6F500!important;color:#0B1725!important;
+}
+button:hover,.button:hover,.btn:hover,.register-button:hover,.hero-cta:hover{
+  background:#FF6B35!important;color:#0B1725!important;
+}
+.rule-toggle,.rule-toggle span,.rules,.rules li{color:#FF6B35!important}
+.reel-card,.contact-person,.faq-item{
+  border-color:#FF6B3560;
+}
+.reel-card:hover,.contact-person:hover,.faq-item:hover,.faq-item[open]{
+  border-color:#FF6B35!important;
+}
+.hero-orbit,.orbit-ring,.countdown-orbit{
+  border-color:#F4E3A1!important;
+  box-shadow:0 0 28px #F4E3A122;
+}
+.countdown-label,.countdown-unit{color:#F5F0E6!important}
+.countdown-number{color:#C6F500!important}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}
+}
+
+
+/* KEC logo: compact, centered, and never stretched */
+.partner-strip .logo-kec{
+  width:180px!important;
+  height:76px!important;
+  min-width:0!important;
+  padding:6px 12px!important;
+  justify-self:center!important;
+  overflow:hidden!important;
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  background:#F5F0E6!important;
+}
+.partner-strip .logo-kec img{
+  display:block!important;
+  width:100%!important;
+  height:100%!important;
+  max-width:100%!important;
+  max-height:100%!important;
+  object-fit:contain!important;
+  object-position:center!important;
+}
+@media(max-width:760px){
+  .partner-strip .logo-kec{
+    width:150px!important;
+    height:66px!important;
+  }
+}
+@media(max-width:390px){
+  .partner-strip .logo-kec{
+    width:132px!important;
+    height:58px!important;
+  }
+}
