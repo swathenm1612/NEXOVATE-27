@@ -3,108 +3,194 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#493044">
+  <meta name="theme-color" content="#172B4D">
   <title>NEXOVATE'27 | Kongu Engineering College</title>
-  <link rel="stylesheet" href="style.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,600;6..96,700;6..96,800&family=DM+Mono:wght@400;500&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="top-header">
-      <div class="logo-group left-logos">
-        <div class="institution-logo"><span class="logo-monogram">CSDA</span><span class="logo-caption">COMPUTER SCIENCE &amp; DESIGN</span></div>
-        <div class="institution-logo"><span class="logo-monogram">CDCC</span><span class="logo-caption">CENTRE FOR DIGITAL COMPUTING</span></div>
-      </div>
-      <div class="college-logo">
-        <div class="institution-logo kec-logo"><span class="logo-monogram">KEC</span><span class="logo-caption">KONGU ENGINEERING COLLEGE</span></div>
-      </div>
-      <div class="logo-group right-logos">
-        <div class="institution-logo iq-logo"><span class="logo-monogram">IQ</span><span class="logo-caption">IQ GAUGE</span></div>
+<header class="site-header">
+  <div class="partner-strip" aria-label="Organising and institution logos">
+    <div class="partner-logos">
+      <div class="logo-card logo-csda"><img src="assets/csda-logo.png" alt="CSDA — Computer Science and Design"></div>
+      <div class="logo-card logo-cdcc"><img src="assets/cdcc-logo.png" alt="CDCC — Centre for Digital Computing"></div>
+    </div>
+    <div class="logo-card logo-kec"><img src="assets/kec-logo.png" alt="Kongu Engineering College"></div>
+    <div class="partner-spacer" aria-hidden="true"></div>
+  </div>
+  <nav class="navbar">
+    <a class="nav-brand" href="#home">NEXOVATE<span>'27</span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <div class="nav-links">
+      <a href="#home">Home</a><a href="#events">Events</a><a href="#schedule">Schedule</a>
+      <a href="#transport">Transport</a><a href="#faq">FAQs</a><a href="#instagram">Instagram ↗</a><a href="#contact">Contact</a>
+      <a class="nav-cta" href="#register">Register <b>↗</b></a>
+    </div>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+  <div class="hero-topline"><span class="live-dot"></span> NATIONAL LEVEL TECHNICAL SYMPOSIUM <span class="topline-year">/ 2027</span></div>
+  <div class="hero-layout">
+    <div class="hero-side-note">KONGU ENGINEERING COLLEGE<br>PERUNDURAI · TAMIL NADU</div>
+    <div class="hero-main">
+      <div class="hero-overline">THINK / BUILD / BREAKTHROUGH</div>
+      <h1 class="hero-title" aria-label="NEXOVATE 2027"><span>NEXO</span><span class="title-cut">VATE</span><sup>'27</sup></h1>
+      <div class="hero-values" aria-label="Symposium values"><span>INNOVATE</span><i>✳</i><span>COMPETE</span><i>✳</i><span>COLLABORATE</span><i>✳</i><span>CREATE</span></div>
+      <p class="hero-tagline">Think beyond. <em>Create what's next.</em></p>
+      <div class="hero-details"><span>21 JANUARY 2027</span><b></b><span>KONGU ENGINEERING COLLEGE</span></div>
+      <a class="primary-button" href="#events"><span>Explore the events</span><i>↗</i></a>
+    </div>
+    <div class="hero-stamp"><span>ONE DAY</span><strong>∞</strong><span>NEW IDEAS</span></div>
+  </div>
+  <div class="hero-bottom">
+    <div class="countdown-intro">THE COUNTDOWN IS ON <span>— DON'T MISS IT</span></div>
+    <div class="countdown-wrap">
+      <div class="countdown-cat-track" aria-hidden="true"><span class="cat-runner"><span class="cat-emoji">🐈</span><span class="cat-says">HI!</span></span></div>
+      <div class="countdown" id="countdown" aria-label="Countdown to NEXOVATE 2027">
+        <div class="count-unit"><strong id="days">--</strong><small>DAYS</small></div>
+        <div class="count-unit"><strong id="hours">--</strong><small>HOURS</small></div>
+        <div class="count-unit"><strong id="minutes">--</strong><small>MINUTES</small></div>
+        <div class="count-unit"><strong id="seconds">--</strong><small>SECONDS</small></div>
       </div>
     </div>
-    <nav class="navbar">
-      <a class="nav-brand" href="#home">NEXOVATE<span>'27</span></a>
-      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-      <div class="nav-links">
-        <a href="#home">Home</a><a href="#events">Events</a><a href="#schedule">Schedule</a>
-        <a href="#transport">Transport</a><a href="#instagram">Instagram</a><a href="#contact">Contact</a>
-        <a class="nav-register" href="#register">Register</a>
-      </div>
-    </nav>
-  </header>
+    <a class="scroll-cue" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
+  </div>
+</section>
 
-  <main>
-    <section class="hero section" id="home">
-      <div class="hero-glow"></div>
-      <p class="eyebrow">NATIONAL LEVEL TECHNICAL SYMPOSIUM</p>
-      <div class="hero-wordmark">NEXOVATE<span>'27</span></div>
-      <p class="hero-tagline">Think beyond. Create what's next.</p>
-      <div class="hero-meta"><span>21 JANUARY 2027</span><i></i><span>KONGU ENGINEERING COLLEGE</span></div>
-      <a class="button button-popcorn" href="#events">Explore events <span>↗</span></a>
-      <div class="countdown-wrap">
-        <p class="countdown-label">THE COUNTDOWN IS ON</p>
-        <div class="countdown" id="countdown">
-          <div><strong id="days">--</strong><span>DAYS</span></div>
-          <div><strong id="hours">--</strong><span>HOURS</span></div>
-          <div><strong id="minutes">--</strong><span>MINUTES</span></div>
-          <div><strong id="seconds">--</strong><span>SECONDS</span></div>
+<section class="intro section" id="about">
+  <div class="section-label"><span>01</span> THE IDEA</div>
+  <div class="intro-grid"><h2>Not just an event.<br><em>A launchpad.</em></h2><div><p class="big-copy">A space for curious minds, brave experiments and ideas that refuse to stay ordinary.</p><p>NEXOVATE'27 brings students together for a day of technical challenges, creative thinking and unexpected discoveries at Kongu Engineering College.</p><a class="under-link" href="#events">Find your event <span>↗</span></a></div></div>
+  <div class="ticker"><div>MAKE IT. TEST IT. OWN IT. &nbsp; ✳ &nbsp; THINK BIGGER. GO FURTHER. &nbsp; ✳ &nbsp; MAKE IT. TEST IT. OWN IT. &nbsp; ✳ &nbsp;</div></div>
+</section>
+
+<section class="events section" id="events">
+  <div class="section-label light"><span>02</span> CHOOSE YOUR ARENA</div>
+  <div class="section-heading"><h2>Bring the ideas.<br><em>Bring the energy.</em></h2><p>Six ways to challenge yourself. One day to make it count.</p></div>
+  <div class="category-line"><span class="category-title">01 / TECHNICAL EVENTS</span><i></i></div>
+  <div class="event-grid">
+    <article class="event-card"><div class="card-top"><span>TECH / 01</span><b>↗</b></div><div class="event-icon">✳</div><h3>Paper<br>Presentation</h3><p>Give your research a stage. Share a sharp idea and defend your perspective.</p><button class="rule-toggle" data-target="paper-rules">EVENT RULES <span>＋</span></button><div class="rules" id="paper-rules"><ul><li>Present an original technical topic.</li><li>Keep within the time allotted by organisers.</li><li>Bring your presentation in a compatible format.</li></ul></div><a class="event-register" href="#register">REGISTER FOR THIS EVENT ↗</a></article>
+    <article class="event-card"><div class="card-top"><span>TECH / 02</span><b>↗</b></div><div class="event-icon">⌘</div><h3>Code<br>Contest</h3><p>Think in logic. Solve under pressure. Let your code do the talking.</p><button class="rule-toggle" data-target="code-rules">EVENT RULES <span>＋</span></button><div class="rules" id="code-rules"><ul><li>Solve problems within the given duration.</li><li>Use only permitted languages and tools.</li><li>Unfair practices may lead to disqualification.</li></ul></div><a class="event-register" href="#register">REGISTER FOR THIS EVENT ↗</a></article>
+    <article class="event-card"><div class="card-top"><span>TECH / 03</span><b>↗</b></div><div class="event-icon">◈</div><h3>UI<br>Royale</h3><p>Turn a blank canvas into an interface that feels effortless and unforgettable.</p><button class="rule-toggle" data-target="ui-rules">EVENT RULES <span>＋</span></button><div class="rules" id="ui-rules"><ul><li>Design an interface based on the event prompt.</li><li>Judging considers usability and creativity.</li><li>Submit before the announced deadline.</li></ul></div><a class="event-register" href="#register">REGISTER FOR THIS EVENT ↗</a></article>
+  </div>
+  <div class="category-line second"><span class="category-title">02 / NON-TECHNICAL EVENTS</span><i></i></div>
+  <div class="event-grid">
+    <article class="event-card"><div class="card-top"><span>PLAY / 01</span><b>↗</b></div><div class="event-icon">♜</div><h3>IPL<br>Auction</h3><p>Build your dream squad, play the budget and make every pick count.</p><button class="rule-toggle" data-target="ipl-rules">EVENT RULES <span>＋</span></button><div class="rules" id="ipl-rules"><ul><li>Participate in a simulated player auction.</li><li>Stay within the announced budget.</li><li>Follow the auction format shared at the venue.</li></ul></div><a class="event-register" href="#register">REGISTER FOR THIS EVENT ↗</a></article>
+    <article class="event-card"><div class="card-top"><span>PLAY / 02</span><b>↗</b></div><div class="event-icon">⌁</div><h3>Clever<br>Quest</h3><p>Connect the clues, trust your instincts and find the way through.</p><button class="rule-toggle" data-target="quest-rules">EVENT RULES <span>＋</span></button><div class="rules" id="quest-rules"><ul><li>Complete each clue round in order.</li><li>Hints may affect scoring.</li><li>Coordinators' decisions are final.</li></ul></div><a class="event-register" href="#register">REGISTER FOR THIS EVENT ↗</a></article>
+    <article class="event-card"><div class="card-top"><span>PLAY / 03</span><b>↗</b></div><div class="event-icon">◉</div><h3>Bluff The<br>Brain</h3><p>Read between the lines. Can you spot the truth hiding in plain sight?</p><button class="rule-toggle" data-target="bluff-rules">EVENT RULES <span>＋</span></button><div class="rules" id="bluff-rules"><ul><li>Make decisions within the round time limit.</li><li>Respect participants and coordinators.</li><li>Round-specific instructions will be shared at the venue.</li></ul></div><a class="event-register" href="#register">REGISTER FOR THIS EVENT ↗</a></article>
+  </div>
+</section>
+
+<section class="schedule section" id="schedule"><div class="section-label"><span>03</span> THE RUN OF SHOW</div><div class="section-heading"><h2>One day.<br><em>Full throttle.</em></h2><p>Indicative schedule. Confirm final timings with the organisers before the event.</p></div>
+  <div class="schedule-list">
+    <div class="schedule-row"><time>09:00 AM</time><strong>Registration &amp; Welcome</strong><small>ARRIVAL</small></div>
+    <div class="schedule-row"><time>10:00 AM</time><strong>Technical Events</strong><small>TECH ARENA</small></div>
+    <div class="schedule-row"><time>01:00 PM</time><strong>Lunch Break</strong><small>RESET</small></div>
+    <div class="schedule-row"><time>02:00 PM</time><strong>Non-Technical Events</strong><small>PLAY ARENA</small></div>
+    <div class="schedule-row"><time>04:00 PM</time><strong>Valedictory &amp; Certificates</strong><small>WRAP UP</small></div>
+  </div>
+</section>
+
+<section class="register section" id="register"><div class="register-box"><div><div class="section-label light"><span>04</span> CLAIM YOUR PLACE</div><h2>Make some<br><em>noise.</em></h2><p>Registration links will be added here when they are confirmed.</p></div><a class="primary-button" href="mailto:YOUR_EMAIL@example.com?subject=NEXOVATE%2727%20Registration%20Enquiry"><span>Registration enquiry</span><i>↗</i></a><div class="register-orbit">N'27</div></div></section>
+
+<section class="transport section" id="transport">
+  <div class="section-label"><span>05</span> FIND THE VENUE</div>
+  <div class="intro-grid transport-grid">
+    <h2>Meet us<br><em>at KEC.</em></h2>
+    <div>
+      <p class="big-copy">Kongu Engineering College</p>
+      <p>Perundurai, Erode, Tamil Nadu, India.</p>
+      <div class="bus-info">
+        <h3>BUS AVAILABILITY</h3>
+        <p>College buses are available from <strong>Perundurai Bus Stand</strong>.</p>
+        <div class="bus-times">
+          <div><span>MORNING</span><strong>7:00 AM – 8:00 AM</strong></div>
+          <div><span>EVENING</span><strong>4:15 PM – 6:00 PM</strong></div>
         </div>
+        <small class="bus-note">Timings are provided for event-day travel. Please confirm the latest schedule with the organisers before departure.</small>
       </div>
-      <div class="scroll-cue">SCROLL TO EXPLORE <span>↓</span></div>
-    </section>
+      <a class="under-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Kongu+Engineering+College+Perundurai">OPEN IN GOOGLE MAPS ↗</a>
+    </div>
+  </div>
+  <div class="map-frame">
+    <iframe title="Map showing Kongu Engineering College, Perundurai" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+      src="https://www.google.com/maps?q=Kongu%20Engineering%20College%2C%20Perundurai%2C%20Tamil%20Nadu&output=embed"
+      allowfullscreen></iframe>
+  </div>
+</section>
 
-    <section class="section about-section" id="about">
-      <div class="section-kicker">01 / THE EXPERIENCE</div>
-      <div class="about-grid">
-        <h2>Ideas deserve<br><em>the spotlight.</em></h2>
-        <div><p class="lead">NEXOVATE'27 brings curious minds, bold ideas and creative energy together for a day of learning, building and friendly competition.</p>
-        <p>Join us at Kongu Engineering College for technical challenges, interactive non-technical events and a chance to connect with innovators from across institutions.</p></div>
+
+<section class="faq section" id="faq">
+  <div class="section-label"><span>06</span> GOOD TO KNOW</div>
+  <div class="faq-heading">
+    <h2>Frequently asked<br><em>questions.</em></h2>
+    <p>Quick answers before you join us at NEXOVATE'27.</p>
+  </div>
+  <div class="faq-list">
+    <details class="faq-item">
+      <summary><span class="faq-number">01</span><span>What are the registration fees?</span><b>＋</b></summary>
+      <div class="faq-answer"><p>Registration fees have not been confirmed yet. Please check the registration section or contact the organising team for the latest fee details.</p></div>
+    </details>
+    <details class="faq-item">
+      <summary><span class="faq-number">02</span><span>Is on-spot registration available?</span><b>＋</b></summary>
+      <div class="faq-answer"><p>On-spot registration is not confirmed at the moment. We recommend registering online in advance and checking with the organisers before travelling.</p></div>
+    </details>
+    <details class="faq-item">
+      <summary><span class="faq-number">03</span><span>Is bus facility available?</span><b>＋</b></summary>
+      <div class="faq-answer"><p>Yes. College buses are available from Perundurai Bus Stand. The current timings shared are 7:00–8:00 AM in the morning and 4:15–6:00 PM in the evening. Please confirm the latest schedule with the organisers before departure.</p></div>
+    </details>
+    <details class="faq-item">
+      <summary><span class="faq-number">04</span><span>What is the last date to register?</span><b>＋</b></summary>
+      <div class="faq-answer"><p>The registration closing date has not been announced yet. Keep an eye on this website and the CSDA Instagram page for updates.</p></div>
+    </details>
+    <details class="faq-item">
+      <summary><span class="faq-number">05</span><span>When and where is NEXOVATE'27?</span><b>＋</b></summary>
+      <div class="faq-answer"><p>NEXOVATE'27 takes place on 21 January 2027 at Kongu Engineering College, Perundurai, Erode, Tamil Nadu.</p></div>
+    </details>
+  </div>
+  <p class="faq-footnote">Need more help? <a href="#contact">Reach out to the organising team ↗</a></p>
+</section>
+
+<section class="social section instagram-section" id="instagram">
+  <div class="social-mark">◎</div>
+  <div class="section-label light"><span>07</span> FOLLOW THE BUILD-UP</div>
+  <div class="instagram-heading">
+    <h2>NEXOVATE'27<br><em>on Instagram.</em></h2>
+    <p>Discover our latest updates, reels and event moments.</p>
+  </div>
+  <div class="reel-grid">
+    <div class="reel-card">
+      <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DUn7YcYEvY4/?lqvp=MTk1cjRhenZ6MzEyZQ==" data-instgrm-version="14"></blockquote>
+    </div>
+    <div class="reel-card">
+      <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DUkYrG3En6p/?knvt=MXRtNGY1N3p5a2s5Mw==" data-instgrm-version="14"></blockquote>
+    </div>
+    <div class="reel-card">
+      <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DUiwvEmkmuL/?jplx=dDYyZnNkcmdxaDBn" data-instgrm-version="14"></blockquote>
+    </div>
+  </div>
+  <a class="instagram-follow" target="_blank" rel="noopener" href="https://www.instagram.com/csda_kec/">FOLLOW @CSDA_KEC ON INSTAGRAM ↗</a>
+</section>
+
+<section class="contact section" id="contact">
+  <div class="section-label"><span>08</span> SAY HELLO</div>
+  <div class="intro-grid">
+    <h2>Questions?<br><em>We're here.</em></h2>
+    <div>
+      <p class="big-copy">Reach out to the NEXOVATE'27 organising team.</p>
+      <p>For event details, registration queries and other assistance, contact:</p>
+      <div class="contact-list">
+        <a class="contact-person" href="tel:+917010414718"><span class="contact-index">01</span><span class="contact-detail"><strong>VISHAL</strong><small>+91 70104 14718</small></span><span class="contact-call">CALL ↗</span></a>
+        <a class="contact-person" href="tel:+919363920806"><span class="contact-index">02</span><span class="contact-detail"><strong>HARISH V</strong><small>+91 93639 20806</small></span><span class="contact-call">CALL ↗</span></a>
       </div>
-    </section>
-
-    <section class="section events-section" id="events">
-      <div class="section-kicker">02 / PICK YOUR CHALLENGE</div>
-      <div class="section-heading"><h2>Events that make<br><em>you think.</em></h2><p>Choose your arena. Bring your best.</p></div>
-      <h3 class="event-category">TECHNICAL EVENTS</h3>
-      <div class="event-grid">
-        <article class="event-card"><span class="event-number">T01</span><div class="event-symbol">✳</div><h3>Paper Presentation</h3><p>Present your research, explain your ideas and make your perspective count.</p><button class="text-button rule-toggle" data-target="paper-rules">View rules ↗</button><div class="rules" id="paper-rules"><strong>Event rules</strong><ul><li>Prepare a presentation on your chosen technical topic.</li><li>Keep the presentation clear, original and within the allotted time.</li><li>Carry your presentation file in a compatible format.</li></ul></div><a class="card-link" href="#register">Register for this event ↗</a></article>
-        <article class="event-card"><span class="event-number">T02</span><div class="event-symbol">⌘</div><h3>Code Contest</h3><p>Put your problem-solving skills to the test with coding challenges.</p><button class="text-button rule-toggle" data-target="code-rules">View rules ↗</button><div class="rules" id="code-rules"><strong>Event rules</strong><ul><li>Participants must solve the problems within the given time.</li><li>Use only the permitted programming languages and tools.</li><li>Any unfair practice may lead to disqualification.</li></ul></div><a class="card-link" href="#register">Register for this event ↗</a></article>
-        <article class="event-card"><span class="event-number">T03</span><div class="event-symbol">◈</div><h3>UI Royale</h3><p>Showcase your design thinking and create interfaces with impact.</p><button class="text-button rule-toggle" data-target="ui-rules">View rules ↗</button><div class="rules" id="ui-rules"><strong>Event rules</strong><ul><li>Create an interface based on the prompt provided.</li><li>Judging considers usability, creativity and visual clarity.</li><li>Submit your work before the announced deadline.</li></ul></div><a class="card-link" href="#register">Register for this event ↗</a></article>
-      </div>
-      <h3 class="event-category non-tech-title">NON-TECHNICAL EVENTS</h3>
-      <div class="event-grid">
-        <article class="event-card"><span class="event-number">N01</span><div class="event-symbol">♜</div><h3>IPL Auction</h3><p>Build your dream team, manage your budget and play the auction smart.</p><button class="text-button rule-toggle" data-target="ipl-rules">View rules ↗</button><div class="rules" id="ipl-rules"><strong>Event rules</strong><ul><li>Teams participate in a simulated player auction.</li><li>Stay within the budget and follow the auction format.</li><li>Final team selection will be evaluated by the organisers.</li></ul></div><a class="card-link" href="#register">Register for this event ↗</a></article>
-        <article class="event-card"><span class="event-number">N02</span><div class="event-symbol">⌁</div><h3>Clever Quest</h3><p>Think quickly, connect the clues and solve your way to the finish.</p><button class="text-button rule-toggle" data-target="quest-rules">View rules ↗</button><div class="rules" id="quest-rules"><strong>Event rules</strong><ul><li>Follow the clues and complete each round in order.</li><li>Hints, if provided, may affect scoring.</li><li>The decision of the event coordinators is final.</li></ul></div><a class="card-link" href="#register">Register for this event ↗</a></article>
-        <article class="event-card"><span class="event-number">N03</span><div class="event-symbol">◉</div><h3>Bluff The Brain</h3><p>Read the room, trust your instincts and separate fact from bluff.</p><button class="text-button rule-toggle" data-target="bluff-rules">View rules ↗</button><div class="rules" id="bluff-rules"><strong>Event rules</strong><ul><li>Listen carefully and make your choices within the time limit.</li><li>Respect other participants and the event coordinators.</li><li>Round-specific instructions will be shared at the venue.</li></ul></div><a class="card-link" href="#register">Register for this event ↗</a></article>
-      </div>
-    </section>
-
-    <section class="section schedule-section" id="schedule">
-      <div class="section-kicker">03 / PLAN YOUR DAY</div><div class="section-heading"><h2>A day full of<br><em>possibilities.</em></h2><p>Indicative event flow. Final timings will be confirmed by the organisers.</p></div>
-      <div class="schedule-list">
-        <div class="schedule-row"><span class="schedule-time">09:00 AM</span><strong>Registration &amp; Welcome</strong><span class="schedule-type">ALL PARTICIPANTS</span></div>
-        <div class="schedule-row"><span class="schedule-time">10:00 AM</span><strong>Technical Events</strong><span class="schedule-type">TECHNICAL</span></div>
-        <div class="schedule-row"><span class="schedule-time">01:00 PM</span><strong>Lunch Break</strong><span class="schedule-type">BREAK</span></div>
-        <div class="schedule-row"><span class="schedule-time">02:00 PM</span><strong>Non-Technical Events</strong><span class="schedule-type">NON-TECHNICAL</span></div>
-        <div class="schedule-row"><span class="schedule-time">04:00 PM</span><strong>Valedictory &amp; Certificates</strong><span class="schedule-type">CLOSING</span></div>
-      </div>
-    </section>
-
-    <section class="section register-section" id="register">
-      <div class="section-kicker">04 / SAVE YOUR SPOT</div><div class="register-panel"><div><p class="eyebrow">YOUR NEXT CHALLENGE STARTS HERE</p><h2>Be part of<br><em>NEXOVATE'27.</em></h2><p>Registration links will be updated here once they are available.</p></div><a class="button button-popcorn" href="mailto:YOUR_EMAIL@example.com?subject=NEXOVATE%2727%20Registration%20Enquiry">Registration enquiry ↗</a></div>
-    </section>
-
-    <section class="section transport-section" id="transport">
-      <div class="section-kicker">05 / GETTING HERE</div><div class="about-grid"><h2>Find your<br><em>way here.</em></h2><div><p class="lead">Kongu Engineering College</p><p>Perundurai, Erode, Tamil Nadu, India.</p><p class="transport-note">Bus timings and transport details will be announced by the organisers. Please confirm the latest schedule before travelling.</p><a class="text-button" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Kongu+Engineering+College+Perundurai">Open venue in Google Maps ↗</a></div></div>
-    </section>
-
-    <section class="section instagram-section" id="instagram"><div class="instagram-content"><div class="section-kicker">06 / FOLLOW THE UPDATES</div><h2>Stay in the<br><em>loop.</em></h2><p>Follow CSDA KEC for announcements, event updates and moments from NEXOVATE'27.</p><a class="button button-popcorn" target="_blank" rel="noopener" href="https://www.instagram.com/csda_kec/">Follow @csda_kec ↗</a></div></section>
-
-    <section class="section contact-section" id="contact"><div class="section-kicker">07 / NEED A HAND?</div><div class="about-grid"><h2>Let's<br><em>connect.</em></h2><div><p class="lead">Have a question about the symposium?</p><p>Reach out to the organising team. Add the confirmed coordinator names and contact numbers before publishing.</p><a class="text-button" href="mailto:YOUR_EMAIL@example.com">Email the organisers ↗</a></div></div></section>
-  </main>
-  <footer class="footer"><a class="footer-brand" href="#home">NEXOVATE<span>'27</span></a><p>Think beyond. Create what's next.</p><small>© 2027 NEXOVATE'27 · Kongu Engineering College</small></footer>
-  <script src="script.js"></script>
-</body>
-</html>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="footer"><a class="footer-brand" href="#home">NEXOVATE<span>'27</span></a><span>THINK BEYOND. CREATE WHAT'S NEXT.</span><small>© 2027 NEXOVATE'27 · KONGU ENGINEERING COLLEGE</small></footer>
+<script src="script.js"></script>
+<script async src="https://www.instagram.com/embed.js"></script>\n</body></html>
