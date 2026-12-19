@@ -1,500 +1,110 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#E9E8F8">
-  <meta name="description" content="NEXOVATE'27 - National Level Technical Symposium at Kongu Engineering College.">
+  <meta name="theme-color" content="#493044">
   <title>NEXOVATE'27 | Kongu Engineering College</title>
-
   <link rel="stylesheet" href="style.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 </head>
-
 <body>
-
-  <!-- HEADER LOGOS -->
-  <header class="top-header">
-    <div class="logo-side left-logos">
-      <img src="assets/csda-logo.png" alt="CSDA Logo">
-      <img src="assets/cdcc-logo.png" alt="CDCC Logo">
+  <header class="site-header">
+    <div class="top-header">
+      <div class="logo-group left-logos">
+        <div class="institution-logo"><span class="logo-monogram">CSDA</span><span class="logo-caption">COMPUTER SCIENCE &amp; DESIGN</span></div>
+        <div class="institution-logo"><span class="logo-monogram">CDCC</span><span class="logo-caption">CENTRE FOR DIGITAL COMPUTING</span></div>
+      </div>
+      <div class="college-logo">
+        <div class="institution-logo kec-logo"><span class="logo-monogram">KEC</span><span class="logo-caption">KONGU ENGINEERING COLLEGE</span></div>
+      </div>
+      <div class="logo-group right-logos">
+        <div class="institution-logo iq-logo"><span class="logo-monogram">IQ</span><span class="logo-caption">IQ GAUGE</span></div>
+      </div>
     </div>
-
-    <div class="college-logo">
-      <img src="assets/kec-logo.png" alt="Kongu Engineering College">
-    </div>
-
-    <div class="logo-side right-logos">
-      <img src="assets/igauge-logo.png" alt="IQ Gauge Logo">
-    </div>
+    <nav class="navbar">
+      <a class="nav-brand" href="#home">NEXOVATE<span>'27</span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <div class="nav-links">
+        <a href="#home">Home</a><a href="#events">Events</a><a href="#schedule">Schedule</a>
+        <a href="#transport">Transport</a><a href="#instagram">Instagram</a><a href="#contact">Contact</a>
+        <a class="nav-register" href="#register">Register</a>
+      </div>
+    </nav>
   </header>
 
-  <!-- NAVIGATION -->
-  <nav class="navbar">
-    <a href="#home" class="nav-brand">NEXOVATE<span>'27</span></a>
-
-    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
-      ☰
-    </button>
-
-    <div class="nav-links" id="navLinks">
-      <a href="#home">HOME</a>
-      <a href="#events">EVENTS</a>
-      <a href="#schedule">SCHEDULE</a>
-      <a href="#transport">TRANSPORT</a>
-      <a href="#instagram">INSTAGRAM ↗</a>
-      <a href="#contact">CONTACT</a>
-      <a href="#register" class="nav-register">REGISTER NOW ↓</a>
-    </div>
-  </nav>
-
   <main>
-
-    <!-- HERO -->
-    <section class="hero" id="home">
-
-      <div class="hero-glow glow-one"></div>
-      <div class="hero-glow glow-two"></div>
-
-      <div class="hero-content">
-
-        <p class="eyebrow reveal">DEPARTMENT OF COMPUTER SCIENCE AND DESIGN</p>
-
-        <img
-          src="assets/nexovate-logo.png"
-          alt="NEXOVATE 2027"
-          class="hero-logo parallax-layer"
-          data-speed="-0.10"
-        >
-
-        <p class="hero-subtitle">
-          A NATIONAL LEVEL TECHNICAL SYMPOSIUM
-        </p>
-
-        <p class="hero-description">
-          Ideas collide. Creativity takes over. Innovation begins.
-        </p>
-
-        <div class="hero-date">
-          <span>21 JANUARY 2027</span>
-          <span class="date-divider">|</span>
-          <span>KONGU ENGINEERING COLLEGE</span>
-        </div>
-
+    <section class="hero section" id="home">
+      <div class="hero-glow"></div>
+      <p class="eyebrow">NATIONAL LEVEL TECHNICAL SYMPOSIUM</p>
+      <div class="hero-wordmark">NEXOVATE<span>'27</span></div>
+      <p class="hero-tagline">Think beyond. Create what's next.</p>
+      <div class="hero-meta"><span>21 JANUARY 2027</span><i></i><span>KONGU ENGINEERING COLLEGE</span></div>
+      <a class="button button-popcorn" href="#events">Explore events <span>↗</span></a>
+      <div class="countdown-wrap">
+        <p class="countdown-label">THE COUNTDOWN IS ON</p>
         <div class="countdown" id="countdown">
-
-          <div class="count-box">
-            <strong id="days">00</strong>
-            <span>DAYS</span>
-          </div>
-
-          <div class="count-box">
-            <strong id="hours">00</strong>
-            <span>HOURS</span>
-          </div>
-
-          <div class="count-box">
-            <strong id="minutes">00</strong>
-            <span>MINUTES</span>
-          </div>
-
-          <div class="count-box">
-            <strong id="seconds">00</strong>
-            <span>SECONDS</span>
-          </div>
-
+          <div><strong id="days">--</strong><span>DAYS</span></div>
+          <div><strong id="hours">--</strong><span>HOURS</span></div>
+          <div><strong id="minutes">--</strong><span>MINUTES</span></div>
+          <div><strong id="seconds">--</strong><span>SECONDS</span></div>
         </div>
-
-        <div class="hero-buttons">
-          <a href="#events" class="btn btn-dark">EXPLORE EVENTS ↗</a>
-          <a href="#register" class="btn btn-accent">REGISTER NOW →</a>
-        </div>
-
       </div>
-
-      <div class="scroll-indicator">
-        SCROLL TO EXPLORE ↓
-      </div>
-
+      <div class="scroll-cue">SCROLL TO EXPLORE <span>↓</span></div>
     </section>
 
-    <!-- ABOUT -->
-    <section class="about section-padding">
-      <div class="section-heading reveal">
-        <p class="eyebrow">THE EXPERIENCE</p>
-        <h2>More than just<br><em>an event.</em></h2>
-      </div>
-
-      <div class="about-content reveal">
-        <p>
-          NEXOVATE'27 brings together technology, creativity,
-          competition and entertainment under one roof.
-          Get ready to challenge your skills, think differently
-          and experience a day full of ideas and excitement.
-        </p>
+    <section class="section about-section" id="about">
+      <div class="section-kicker">01 / THE EXPERIENCE</div>
+      <div class="about-grid">
+        <h2>Ideas deserve<br><em>the spotlight.</em></h2>
+        <div><p class="lead">NEXOVATE'27 brings curious minds, bold ideas and creative energy together for a day of learning, building and friendly competition.</p>
+        <p>Join us at Kongu Engineering College for technical challenges, interactive non-technical events and a chance to connect with innovators from across institutions.</p></div>
       </div>
     </section>
 
-    <!-- EVENTS -->
-    <section class="events-section section-padding" id="events">
-
-      <div class="section-heading reveal">
-        <p class="eyebrow">CHOOSE YOUR BATTLE</p>
-        <h2>Explore the <em>events.</em></h2>
-        <p class="section-description">
-          Six events. Two categories. Endless possibilities.
-        </p>
+    <section class="section events-section" id="events">
+      <div class="section-kicker">02 / PICK YOUR CHALLENGE</div>
+      <div class="section-heading"><h2>Events that make<br><em>you think.</em></h2><p>Choose your arena. Bring your best.</p></div>
+      <h3 class="event-category">TECHNICAL EVENTS</h3>
+      <div class="event-grid">
+        <article class="event-card"><span class="event-number">T01</span><div class="event-symbol">✳</div><h3>Paper Presentation</h3><p>Present your research, explain your ideas and make your perspective count.</p><button class="text-button rule-toggle" data-target="paper-rules">View rules ↗</button><div class="rules" id="paper-rules"><strong>Event rules</strong><ul><li>Prepare a presentation on your chosen technical topic.</li><li>Keep the presentation clear, original and within the allotted time.</li><li>Carry your presentation file in a compatible format.</li></ul></div><a class="card-link" href="#register">Register for this event ↗</a></article>
+        <article class="event-card"><span class="event-number">T02</span><div class="event-symbol">⌘</div><h3>Code Contest</h3><p>Put your problem-solving skills to the test with coding challenges.</p><button class="text-button rule-toggle" data-target="code-rules">View rules ↗</button><div class="rules" id="code-rules"><strong>Event rules</strong><ul><li>Participants must solve the problems within the given time.</li><li>Use only the permitted programming languages and tools.</li><li>Any unfair practice may lead to disqualification.</li></ul></div><a class="card-link" href="#register">Register for this event ↗</a></article>
+        <article class="event-card"><span class="event-number">T03</span><div class="event-symbol">◈</div><h3>UI Royale</h3><p>Showcase your design thinking and create interfaces with impact.</p><button class="text-button rule-toggle" data-target="ui-rules">View rules ↗</button><div class="rules" id="ui-rules"><strong>Event rules</strong><ul><li>Create an interface based on the prompt provided.</li><li>Judging considers usability, creativity and visual clarity.</li><li>Submit your work before the announced deadline.</li></ul></div><a class="card-link" href="#register">Register for this event ↗</a></article>
       </div>
-
-      <!-- TECHNICAL -->
-      <div class="event-category technical-category">
-
-        <div class="category-heading reveal">
-          <span class="category-number">01 /</span>
-          <div>
-            <p class="eyebrow">THINK. BUILD. INNOVATE.</p>
-            <h3>TECHNICAL<span>.</span></h3>
-          </div>
-        </div>
-
-        <div class="event-grid">
-
-          <article class="event-card reveal">
-            <div class="event-card-top">
-              <span>TECH 01</span>
-              <span class="event-symbol">✳</span>
-            </div>
-            <h4>Paper Presentation</h4>
-            <p>Present your ideas, research and innovations. Make your knowledge speak.</p>
-            <div class="event-actions">
-              <button class="rules-btn" data-event="paper">VIEW RULES ↗</button>
-              <a class="event-register" href="#register">REGISTER →</a>
-            </div>
-            <div class="rules-panel" id="rules-paper">
-              <h5>Paper Presentation Rules</h5>
-              <p>Event-specific rules will be announced by the organisers.</p>
-            </div>
-          </article>
-
-          <article class="event-card reveal">
-            <div class="event-card-top">
-              <span>TECH 02</span>
-              <span class="event-symbol">⌘</span>
-            </div>
-            <h4>Code Contest</h4>
-            <p>Think fast. Write smart. Solve challenges through code.</p>
-            <div class="event-actions">
-              <button class="rules-btn" data-event="code">VIEW RULES ↗</button>
-              <a class="event-register" href="#register">REGISTER →</a>
-            </div>
-            <div class="rules-panel" id="rules-code">
-              <h5>Code Contest Rules</h5>
-              <p>Event-specific rules will be announced by the organisers.</p>
-            </div>
-          </article>
-
-          <article class="event-card reveal">
-            <div class="event-card-top">
-              <span>TECH 03</span>
-              <span class="event-symbol">◈</span>
-            </div>
-            <h4>UI Royale</h4>
-            <p>Turn imagination into interfaces. Let your design do the talking.</p>
-            <div class="event-actions">
-              <button class="rules-btn" data-event="ui">VIEW RULES ↗</button>
-              <a class="event-register" href="#register">REGISTER →</a>
-            </div>
-            <div class="rules-panel" id="rules-ui">
-              <h5>UI Royale Rules</h5>
-              <p>Event-specific rules will be announced by the organisers.</p>
-            </div>
-          </article>
-
-        </div>
+      <h3 class="event-category non-tech-title">NON-TECHNICAL EVENTS</h3>
+      <div class="event-grid">
+        <article class="event-card"><span class="event-number">N01</span><div class="event-symbol">♜</div><h3>IPL Auction</h3><p>Build your dream team, manage your budget and play the auction smart.</p><button class="text-button rule-toggle" data-target="ipl-rules">View rules ↗</button><div class="rules" id="ipl-rules"><strong>Event rules</strong><ul><li>Teams participate in a simulated player auction.</li><li>Stay within the budget and follow the auction format.</li><li>Final team selection will be evaluated by the organisers.</li></ul></div><a class="card-link" href="#register">Register for this event ↗</a></article>
+        <article class="event-card"><span class="event-number">N02</span><div class="event-symbol">⌁</div><h3>Clever Quest</h3><p>Think quickly, connect the clues and solve your way to the finish.</p><button class="text-button rule-toggle" data-target="quest-rules">View rules ↗</button><div class="rules" id="quest-rules"><strong>Event rules</strong><ul><li>Follow the clues and complete each round in order.</li><li>Hints, if provided, may affect scoring.</li><li>The decision of the event coordinators is final.</li></ul></div><a class="card-link" href="#register">Register for this event ↗</a></article>
+        <article class="event-card"><span class="event-number">N03</span><div class="event-symbol">◉</div><h3>Bluff The Brain</h3><p>Read the room, trust your instincts and separate fact from bluff.</p><button class="text-button rule-toggle" data-target="bluff-rules">View rules ↗</button><div class="rules" id="bluff-rules"><strong>Event rules</strong><ul><li>Listen carefully and make your choices within the time limit.</li><li>Respect other participants and the event coordinators.</li><li>Round-specific instructions will be shared at the venue.</li></ul></div><a class="card-link" href="#register">Register for this event ↗</a></article>
       </div>
-
-      <!-- NON TECHNICAL -->
-      <div class="event-category nontech-category">
-
-        <div class="category-heading reveal">
-          <span class="category-number">02 /</span>
-          <div>
-            <p class="eyebrow">PLAY. STRATEGISE. CONQUER.</p>
-            <h3>NON-TECHNICAL<span>.</span></h3>
-          </div>
-        </div>
-
-        <div class="event-grid">
-
-          <article class="event-card reveal">
-            <div class="event-card-top">
-              <span>NON-TECH 01</span>
-              <span class="event-symbol">♛</span>
-            </div>
-            <h4>IPL Auction</h4>
-            <p>Build your dream team, manage your budget and make winning bids.</p>
-            <div class="event-actions">
-              <button class="rules-btn" data-event="ipl">VIEW RULES ↗</button>
-              <a class="event-register" href="#register">REGISTER →</a>
-            </div>
-            <div class="rules-panel" id="rules-ipl">
-              <h5>IPL Auction Rules</h5>
-              <p>Event-specific rules will be announced by the organisers.</p>
-            </div>
-          </article>
-
-          <article class="event-card reveal">
-            <div class="event-card-top">
-              <span>NON-TECH 02</span>
-              <span class="event-symbol">?</span>
-            </div>
-            <h4>Clever Quest</h4>
-            <p>Test your knowledge, solve puzzles and unlock the next challenge.</p>
-            <div class="event-actions">
-              <button class="rules-btn" data-event="quest">VIEW RULES ↗</button>
-              <a class="event-register" href="#register">REGISTER →</a>
-            </div>
-            <div class="rules-panel" id="rules-quest">
-              <h5>Clever Quest Rules</h5>
-              <p>Event-specific rules will be announced by the organisers.</p>
-            </div>
-          </article>
-
-          <article class="event-card reveal">
-            <div class="event-card-top">
-              <span>NON-TECH 03</span>
-              <span class="event-symbol">♠</span>
-            </div>
-            <h4>Bluff The Brain</h4>
-            <p>Trust your instincts, read the room and outsmart your opponents.</p>
-            <div class="event-actions">
-              <button class="rules-btn" data-event="bluff">VIEW RULES ↗</button>
-              <a class="event-register" href="#register">REGISTER →</a>
-            </div>
-            <div class="rules-panel" id="rules-bluff">
-              <h5>Bluff The Brain Rules</h5>
-              <p>Event-specific rules will be announced by the organisers.</p>
-            </div>
-          </article>
-
-        </div>
-      </div>
-
     </section>
 
-    <!-- SCHEDULE -->
-    <section class="schedule-section section-padding" id="schedule">
-
-      <div class="section-heading reveal">
-        <p class="eyebrow">MISSION TIMELINE</p>
-        <h2>Event-day <em>schedule.</em></h2>
-        <p class="section-description">
-          Indicative schedule. Final timings will be confirmed by the organisers.
-        </p>
-      </div>
-
+    <section class="section schedule-section" id="schedule">
+      <div class="section-kicker">03 / PLAN YOUR DAY</div><div class="section-heading"><h2>A day full of<br><em>possibilities.</em></h2><p>Indicative event flow. Final timings will be confirmed by the organisers.</p></div>
       <div class="schedule-list">
-
-        <div class="schedule-row reveal">
-          <span class="schedule-time">08:45 AM</span>
-          <div>
-            <h4>Opening & Inauguration</h4>
-            <p>Welcome address and inauguration.</p>
-          </div>
-        </div>
-
-        <div class="schedule-row reveal">
-          <span class="schedule-time">09:30 AM</span>
-          <div>
-            <h4>Technical Events Begin</h4>
-            <p>Paper Presentation, Code Contest and UI Royale.</p>
-          </div>
-        </div>
-
-        <div class="schedule-row reveal">
-          <span class="schedule-time">01:00 PM</span>
-          <div>
-            <h4>Lunch Break</h4>
-            <p>Lunch and refreshments.</p>
-          </div>
-        </div>
-
-        <div class="schedule-row highlight-row reveal">
-          <span class="schedule-time">02:00 PM</span>
-          <div>
-            <h4>NON-TECHNICAL EVENTS BEGIN</h4>
-            <p>IPL Auction, Clever Quest and Bluff The Brain.</p>
-          </div>
-          <span class="schedule-tag">02 PM ONWARDS</span>
-        </div>
-
-        <div class="schedule-row reveal">
-          <span class="schedule-time">03:45 PM</span>
-          <div>
-            <h4>Valedictory</h4>
-            <p>Closing session and certificates.</p>
-          </div>
-        </div>
-
+        <div class="schedule-row"><span class="schedule-time">09:00 AM</span><strong>Registration &amp; Welcome</strong><span class="schedule-type">ALL PARTICIPANTS</span></div>
+        <div class="schedule-row"><span class="schedule-time">10:00 AM</span><strong>Technical Events</strong><span class="schedule-type">TECHNICAL</span></div>
+        <div class="schedule-row"><span class="schedule-time">01:00 PM</span><strong>Lunch Break</strong><span class="schedule-type">BREAK</span></div>
+        <div class="schedule-row"><span class="schedule-time">02:00 PM</span><strong>Non-Technical Events</strong><span class="schedule-type">NON-TECHNICAL</span></div>
+        <div class="schedule-row"><span class="schedule-time">04:00 PM</span><strong>Valedictory &amp; Certificates</strong><span class="schedule-type">CLOSING</span></div>
       </div>
     </section>
 
-    <!-- REGISTRATION -->
-    <section class="register-section section-padding" id="register">
-
-      <div class="register-content reveal">
-        <p class="eyebrow">YOUR NEXT MOVE</p>
-        <h2>Ready to be<br><em>part of it?</em></h2>
-        <p>Choose your event and complete your registration.</p>
-
-        <a href="#" id="mainRegisterLink" class="btn btn-accent" target="_blank" rel="noopener">
-          REGISTER HERE ↗
-        </a>
-
-        <p class="registration-note">
-          Registration guidelines and event-wise rules are available
-          in the respective event sections.
-        </p>
-      </div>
-
+    <section class="section register-section" id="register">
+      <div class="section-kicker">04 / SAVE YOUR SPOT</div><div class="register-panel"><div><p class="eyebrow">YOUR NEXT CHALLENGE STARTS HERE</p><h2>Be part of<br><em>NEXOVATE'27.</em></h2><p>Registration links will be updated here once they are available.</p></div><a class="button button-popcorn" href="mailto:YOUR_EMAIL@example.com?subject=NEXOVATE%2727%20Registration%20Enquiry">Registration enquiry ↗</a></div>
     </section>
 
-    <!-- TRANSPORT & VENUE -->
-    <section class="transport-section section-padding" id="transport">
-
-      <div class="section-heading reveal">
-        <p class="eyebrow">GET TO THE SITE</p>
-        <h2>Transport & <em>venue.</em></h2>
-        <p class="section-description">
-          Plan your arrival at Kongu Engineering College.
-        </p>
-      </div>
-
-      <div class="venue-card reveal">
-        <span class="eyebrow">VENUE</span>
-        <h3>Kongu Engineering College</h3>
-        <p>Perundurai, Erode, Tamil Nadu, India.</p>
-      </div>
-
-      <div class="bus-card reveal">
-
-        <div class="bus-route">
-          <span class="eyebrow">BUS ROUTE</span>
-          <h4>Perundurai Bus Stand ⇄ Kongu Engineering College</h4>
-        </div>
-
-        <div class="bus-timing">
-          <div>
-            <span class="eyebrow">MORNING</span>
-            <strong>7:00 AM – 8:45 AM</strong>
-          </div>
-
-          <div>
-            <span class="eyebrow">EVENING</span>
-            <strong>4:15 PM – 6:30 PM</strong>
-          </div>
-        </div>
-
-      </div>
-
-      <div class="map-container reveal">
-        <iframe
-          title="Kongu Engineering College location map"
-          src="https://maps.google.com/maps?q=Kongu%20Engineering%20College%2C%20Perundurai&t=&z=14&ie=UTF8&iwloc=&output=embed"
-          loading="lazy"
-          referrerpolicy="no-referrer-when-downgrade">
-        </iframe>
-      </div>
-
-      <a
-        href="https://www.google.com/maps/search/?api=1&query=Kongu+Engineering+College"
-        target="_blank"
-        rel="noopener"
-        class="map-link">
-        OPEN DIRECTIONS IN GOOGLE MAPS ↗
-      </a>
-
+    <section class="section transport-section" id="transport">
+      <div class="section-kicker">05 / GETTING HERE</div><div class="about-grid"><h2>Find your<br><em>way here.</em></h2><div><p class="lead">Kongu Engineering College</p><p>Perundurai, Erode, Tamil Nadu, India.</p><p class="transport-note">Bus timings and transport details will be announced by the organisers. Please confirm the latest schedule before travelling.</p><a class="text-button" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Kongu+Engineering+College+Perundurai">Open venue in Google Maps ↗</a></div></div>
     </section>
 
-    <!-- INSTAGRAM -->
-    <section class="instagram-section section-padding" id="instagram">
+    <section class="section instagram-section" id="instagram"><div class="instagram-content"><div class="section-kicker">06 / FOLLOW THE UPDATES</div><h2>Stay in the<br><em>loop.</em></h2><p>Follow CSDA KEC for announcements, event updates and moments from NEXOVATE'27.</p><a class="button button-popcorn" target="_blank" rel="noopener" href="https://www.instagram.com/csda_kec/">Follow @csda_kec ↗</a></div></section>
 
-      <div class="instagram-content reveal">
-        <p class="eyebrow">STAY CONNECTED</p>
-        <h2>Follow the <em>vibe.</em></h2>
-        <p>Updates, announcements and everything happening around NEXOVATE.</p>
-
-        <a
-          href="https://www.instagram.com/csda_kec?jplx=ajBhMTA4Nm12ZWw4"
-          target="_blank"
-          rel="noopener"
-          class="btn btn-dark">
-          FOLLOW @CSDA_KEC ↗
-        </a>
-      </div>
-
-    </section>
-
-    <!-- CONTACT -->
-    <section class="contact-section section-padding" id="contact">
-
-      <div class="section-heading reveal">
-        <p class="eyebrow">NEED ASSISTANCE?</p>
-        <h2>Contact the <em>team.</em></h2>
-        <p class="section-description">
-          Reach out to the organisers for event and registration queries.
-        </p>
-      </div>
-
-      <div class="contact-grid">
-
-        <article class="contact-card reveal">
-          <span>01 / ORGANISER</span>
-          <h3>Organiser One</h3>
-          <a href="tel:+910000000001">+91 00000 00001 ↗</a>
-          <p>Contact for event and registration enquiries.</p>
-        </article>
-
-        <article class="contact-card reveal">
-          <span>02 / ORGANISER</span>
-          <h3>Organiser Two</h3>
-          <a href="tel:+910000000002">+91 00000 00002 ↗</a>
-          <p>Contact for event and registration enquiries.</p>
-        </article>
-
-        <article class="contact-card reveal">
-          <span>03 / ORGANISER</span>
-          <h3>Organiser Three</h3>
-          <a href="tel:+910000000003">+91 00000 00003 ↗</a>
-          <p>Contact for event and registration enquiries.</p>
-        </article>
-
-      </div>
-
-    </section>
-
+    <section class="section contact-section" id="contact"><div class="section-kicker">07 / NEED A HAND?</div><div class="about-grid"><h2>Let's<br><em>connect.</em></h2><div><p class="lead">Have a question about the symposium?</p><p>Reach out to the organising team. Add the confirmed coordinator names and contact numbers before publishing.</p><a class="text-button" href="mailto:YOUR_EMAIL@example.com">Email the organisers ↗</a></div></div></section>
   </main>
-
-  <!-- FOOTER -->
-  <footer class="footer">
-    <div>
-      <h2>NEXOVATE<span>'27</span></h2>
-      <p>Think Beyond. Create Beyond.</p>
-    </div>
-
-    <div class="footer-right">
-      <p>21 JANUARY 2027</p>
-      <p>KONGU ENGINEERING COLLEGE</p>
-    </div>
-
-    <p class="copyright">
-      © 2027 NEXOVATE'27 | Department of Computer Science and Design
-    </p>
-  </footer>
-
+  <footer class="footer"><a class="footer-brand" href="#home">NEXOVATE<span>'27</span></a><p>Think beyond. Create what's next.</p><small>© 2027 NEXOVATE'27 · Kongu Engineering College</small></footer>
   <script src="script.js"></script>
 </body>
 </html>
